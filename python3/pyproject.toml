@@ -11,13 +11,13 @@ authors = [
     {name = "Stefano Marello"}
 ]
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
 test = [
-    "pytest",
-    "pytest-cov",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
 ]
 
 [tool.setuptools.packages.find]

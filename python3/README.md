@@ -2,6 +2,9 @@
 
 See [kata README](../README.md) for the exercise explanation.
 
+## Requirements
+Python 3.10 or newer.
+
 ## Setup
 
 ### 1. Create and activate virtual environment
