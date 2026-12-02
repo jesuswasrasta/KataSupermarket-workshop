@@ -2,9 +2,12 @@
     "name": "jesuswasrasta/katasupermarket",
     "license": "GPL-3.0",
     "description": "KataSupermarket",
+    "require": {
+        "php": ">=8.4.1"
+    },
     "require-dev": {
-        "phpunit/phpunit": "^11",
-        "squizlabs/php_codesniffer": "*"
+        "phpunit/phpunit": "^13.4",
+        "squizlabs/php_codesniffer": "^4.0.4"
     },
     "authors": [
         {
